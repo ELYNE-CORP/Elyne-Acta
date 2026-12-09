@@ -4,7 +4,7 @@
 **Catalog status: Preview**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 A local desktop application joining conversation, memory, document retrieval, and tool-based action with operation traceability.
 
